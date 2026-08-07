@@ -1,0 +1,16 @@
+# https://github.com/Khan/genqlient/blob/main/docs/genqlient.yaml
+schema: schema.graphql
+operations:
+- genqlient.graphql
+generated: generated.go
+package: guku
+optional: pointer
+bindings:
+  AWSTimestamp:
+    type: string
+  AWSDateTime:
+    type: string
+  AWSDate:
+    type: string
+  AWSJSON:
+    type: string
